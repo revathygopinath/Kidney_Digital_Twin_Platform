@@ -1,0 +1,4 @@
+patient_id,current_eGFR,heldout_6m_eGFR,true_6m_eGFR,heldout_12m_eGFR,true_12m_eGFR,heldout_deterioration_score,exploratory_category,heldout_label,true_flag,classifier_outcome
+P001,76.1,76.17,75.4,76.19,75.5,0.0,Low,0,0,correct
+P006,82.4,81.61,79.3,82.56,77.2,0.0,Low,0,1,false negative
+P056,83.1,82.18,84.4,81.74,84.1,0.55,Medium,1,0,false positive
